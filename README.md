@@ -109,3 +109,5 @@ Java version: see `pom.xml`. Build: `build.ps1`.
 ## License
 
 [GNU General Public License v3.0](LICENSE). Copyright © zisunny104 and contributors.
+
+[授權沿革與致謝](ACKNOWLEDGMENTS.md)
